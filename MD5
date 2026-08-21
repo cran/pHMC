@@ -1,0 +1,16 @@
+afd8e5ecb1667a183f35992ef9866d2b *DESCRIPTION
+5348dfddd6735ebedec3c39ca1bd92cd *NAMESPACE
+11873f8373b715b0fe122f8a06641539 *R/methods.R
+a79195248be15710db17c2b3940f98e8 *R/models.R
+d8f6932f04c7204bf8924c1140f4acfa *R/phmc.R
+829a9c9184b4a9e78fc11b7171e66861 *R/proximal.R
+1d1cb5231082df7f3c900c070303e6d3 *R/tune.R
+1dda19015f0aa969acee990c150e3ac9 *build/partial.rdb
+4528bc6a9c03cdf111787b0fb4614270 *inst/WORDLIST
+2479923cb7f4d3d6b35cfac29c667580 *man/phmc.Rd
+567c83521ba4508555471627f970bdc7 *man/phmc_methods.Rd
+3f525af23589af53f697f06399d92786 *man/phmc_tune.Rd
+e3985101f2bdf54af7be329d6f1efef6 *man/proximal_operators.Rd
+7576e0f19383608f0d061336da56e547 *man/specialized_models.Rd
+a8345e6b60b78c094bba9404d4db6c8b *tests/testthat.R
+66cb66504980b5e8d11b4ac80326aaf7 *tests/testthat/test-phmc.R
